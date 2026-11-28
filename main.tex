@@ -98,9 +98,7 @@
         engineering support requests.
 
     \item Developed an administrative activity-log interface backed by DynamoDB audit records, enabling administrators to trace user actions and investigate platform activity.
-    \item Cut encrypted S3 data-source onboarding from 15 minutes to 1 minute by
-        automating KMS key-policy grants for AWS Glue Crawlers using AWS CDK
-        and Lambda, eliminating a manual, error-prone configuration step.
+    \item Automated KMS permission provisioning for AWS Glue Crawlers through dynamically generated CloudFormation templates, eliminating manual IAM configuration when onboarding encrypted S3 data sources.
     \item Strengthened release quality for an 11-microservice AWS data governance platform by extending its 5-stage GitLab CI/CD pipeline to enforce SonarQube quality gates on the UAT branch and keeping parallel pytest/Jest/Vitest suites, SAST, and CDK synth checks passing across 3 language stacks.
 
 \end{resumeitemize}
