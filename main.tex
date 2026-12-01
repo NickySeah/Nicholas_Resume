@@ -110,10 +110,7 @@
         interfaces by extracting shared validation and transformation
         components, simplifying maintenance and reducing regression risk for
         future changes.
-    \item Resolved 2 production defects in scheduled .NET batch jobs processing
-        1,000 records daily by tracing failures across C\# application logic and
-        SQL Server stored procedures, and validating fixes through formal change
-        requests.
+    \item Investigated and addressed 2 production defects in scheduled .NET batch jobs for a multi-institution healthcare queue management system by tracing C\# application logic and SQL Server stored procedures, documenting fixes and regression test cases for formal change requests.
 
 \end{resumeitemize}
 
@@ -130,18 +127,19 @@
 \textbf{\href{https://github.com/leandrogay/PokeSwap}{PokeSwap - Event-Driven Microservices Marketplace | RabbitMQ, Docker, Kong}}
 
 \begin{resumeitemize}
-    \item Designed RabbitMQ-based asynchronous messaging across 4
-        microservices, processing 50+ concurrent simulated card transfers with
-        zero dropped or duplicated messages using durable queues and idempotent
-        consumers.
-
-    \item Containerized the microservice stack with Docker Compose and configured Kong API Gateway for centralized routing and CORS across service endpoints.
+    \item Designed and implemented an end-to-end card purchasing workflow using Python Flask, orchestrating 4 microservices to handle buyer credit deductions, transaction recording, seller payouts and automated refunds.
+    
+    \item Implemented RabbitMQ publishers and consumers for asynchronous email notifications using durable queues and manual message acknowledgements, alongside scheduled auction expiry and purchase timeout handling.
 \end{resumeitemize}
 
 \textbf{\href{https://github.com/NickySeah/DutyNotFree}{DutyNotFree - Full-Stack Application | Spring Boot, JWT, MySQL}}
 
 \begin{resumeitemize}
-    \item Led a 5-member team through 5 sprints to deliver a trade platform for tracking tariffs, exploring free trade agreements, and estimating shipment duties on schedule, owning sprint planning and code reviews. Built the Spring Boot/MySQL backend with JWT authentication and 405 automated tests, achieving 95.4\% line coverage.
+    \item Led a 5-member team to deliver a full-stack trade platform, implementing tariff wishlist management, REST APIs and scheduled email notifications using Spring Boot and MySQL.
+
+    \item Designed and implemented Better Auth–Spring Security integration using RS256 JWTs, Axios request interceptors and JWKS-based token validation to secure backend APIs.
+
+    \item Developed authentication, tariff management, administrative and wishlist interfaces using Next.js, and independently deployed the frontend to Vercel.
 \end{resumeitemize}
 
 \section{Skills}
@@ -150,11 +148,11 @@
 
 \textbf{Frameworks:} .NET, Spring Boot, React, Next.js, Express \\
 
-\textbf{Cloud \& Infrastructure:}  AWS (Lambda, S3, Glue, KMS, Cognito, Amplify, CDK), Docker, RabbitMQ \\
+\textbf{Cloud \& Infrastructure:}  AWS (Lambda, S3, Glue, KMS, Cognito, Amplify, CDK, CloudFormation), Docker, RabbitMQ \\
 
 \textbf{Databases:} MySQL, SQL Server, MongoDB, DynamoDB, Supabase \\
 
-\textbf{DevOps \& Tools:} GitLab CI/CD, SonarQube, Docker, Kong, pytest, Jest, GraphQL
+\textbf{DevOps \& Tools:} GitLab CI/CD, SonarQube, Kong, pytest, Jest, GraphQL
 
 \section{Certifications}
 
